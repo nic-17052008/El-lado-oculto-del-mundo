@@ -1,11 +1,14 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contacto - El lado oculto del mundo</title>
+    <link rel="icon" type="image/png" href="logo.png">
+    <link rel="stylesheet" href="estilo.css">
+</head>
+<body>
     <header>
-        <link rel="icon" type="image/jpeg" href="logo.png">
-        <meta charset="UTF-8">
-        <meta name="viewport" content="width=device-width, initial-scale=1.0">
-        <title>Contacto - El lado oculto del mundo</title>
-        <link rel="stylesheet" href="estilo.css">
         <nav>
             <a href="index.html">Inicio</a>
             <a href="historias.html">Historias</a>
@@ -14,29 +17,27 @@
         </nav>
         <h1>CONTACTO</h1>
     </header>
-    <body>
-        <main>
 
-            <section id="contacto">
-                <h2>Formulario de contacto</h2>
-                <form action="#" method="post">
-                    <label for="nombre">Nombre:</label>
-                    <input type="text" id="nombre" name="nombre" required>
-                    <br>
-                    <label for="email">Correo electrónico:</label>
-                    <input type="email" id="email" name="email" required>
-                    <br>
-                    <label for="mensaje">Mensaje:</label>
-                    <textarea id="mensaje" name="mensaje" required></textarea>
-                    <br>
-                    <button type="submit">Enviar</button>
-                </form>
-            </section>
+    <main>
+        <section id="contacto">
+            <h2>Formulario de contacto</h2>
+            <form action="#" method="post">
+                <label for="nombre">Nombre:</label>
+                <input type="text" id="nombre" name="nombre" required>
 
-        </main>
-        <footer id="contacto">
-            <p>© 2026 - El lado oculto del mundo</p>
-        </footer>
+                <label for="email">Correo electrónico:</label>
+                <input type="email" id="email" name="email" required>
 
-    </body>
-    </html>
+                <label for="mensaje">Mensaje:</label>
+                <textarea id="mensaje" name="mensaje" rows="6" required></textarea>
+
+                <button type="submit">Enviar</button>
+            </form>
+        </section>
+    </main>
+
+    <footer>
+        <p>© 2026 - El lado oculto del mundo</p>
+    </footer>
+</body>
+</html>
