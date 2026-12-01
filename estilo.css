@@ -1,38 +1,25 @@
-:root {
-    --rojo: #8b0000;
-    --texto: #d6cfcf;
-}
-
 html {
     background-color: #000000;
-    color: var(--texto);
-    font-family: Georgia, "Times New Roman", serif;
+    color: #d6cfcf;
+    font-family: terror, serif;
 }
 
 body {
     margin: 0;
-    line-height: 1.6;
 }
 
-/* ---------- Cabecera y menú ---------- */
 header {
-    background-color: #111;
     background-image: url('fondo.jpg');
     background-repeat: no-repeat;
     background-size: cover;
     background-position: center;
-    min-height: 40vh;
+    min-height: 70vh;
     display: flex;
     flex-direction: column;
 }
 
-body.portada header {
-    min-height: 70vh;
-}
-
 nav {
     display: flex;
-    flex-wrap: wrap;
     justify-content: center;
     gap: 30px;
     padding: 15px;
@@ -40,19 +27,17 @@ nav {
 }
 
 nav a {
-    color: var(--texto);
+    color: #d6cfcf;
     text-decoration: none;
     font-size: 18px;
-    transition: color 0.3s, text-shadow 0.3s;
 }
 
 nav a:hover {
-    color: var(--rojo);
-    text-shadow: 0 0 8px var(--rojo);
+    color: #8b0000;
 }
 
 h1 {
-    color: var(--texto);
+    color: #d6cfcf;
     text-align: center;
     font-size: 36px;
     margin: 0;
@@ -60,86 +45,55 @@ h1 {
     display: flex;
     align-items: center;
     justify-content: center;
-    text-shadow: 0 0 15px var(--rojo), 2px 2px 6px #000;
 }
 
-/* ---------- Contenido ---------- */
 main {
     width: 80%;
-    max-width: 1100px;
     margin: 0 auto;
     padding: 20px;
-}
-
-main h2 {
     text-align: center;
-    text-shadow: 0 0 10px rgba(139, 0, 0, 0.8);
 }
 
-main p {
-    text-align: left;
-}
-
-#inicio, #objetivo {
-    max-width: 800px;
-    margin: 40px auto;
-}
-
-/* ---------- Historias (maqueta con flex) ---------- */
-.historia {
-    display: flex;
-    align-items: center;
-    gap: 40px;
-    margin: 70px 0;
-}
-
-.historia:nth-child(even) {
-    flex-direction: row-reverse;
-}
-
-.historia .fotos {
-    width: 45%;
-    flex-shrink: 0;
-    margin: 0;
-}
-
-.historia .historias {
-    flex: 1;
-}
-
-.titulos {
-    margin: 0 0 20px;
-    font-size: xx-large;
-    text-align: left;
-    text-shadow: 0 0 10px rgba(139, 0, 0, 0.8);
-    transition: color 0.3s;
-}
-
-main .historias .titulos {
-    text-align: left;
+.titulos{
+    margin: 70px;
+    font-size:xx-large;
 }
 
 .titulos:hover {
-    color: var(--rojo);
+    color: #8b0000;
+}
+
+
+footer {
+    text-align: center;
+    padding: 20px;
+    
 }
 
 .fotos {
-    max-width: 100%;
-    height: auto;
-    display: block;
-    border-radius: 6px;
-    border: 1px solid #333;
-    filter: grayscale(40%) contrast(115%) brightness(85%);
-    box-shadow: 0 0 25px rgba(139, 0, 0, 0.7);
-    transition: transform 0.3s ease, filter 0.3s ease;
+  
+  width: 800px;       
+  max-width: 100%;     
+  height: auto;       
+
+  
+  display: block;
+  margin: 20px auto;   
+  border-radius: 6px;  
+  border: 1px solid #333;
+  filter: grayscale(40%) contrast(115%) brightness(85%); 
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.8); 
+  transition: transform 0.3s ease, filter 0.3s ease;
 }
 
-.fotos:hover {
-    filter: grayscale(0%) contrast(115%) brightness(100%);
-    transform: scale(1.02);
+.historias{
+    margin-bottom: auto;
+    margin-left: 30px;
+    margin-right: 20px;
 }
 
-/* ---------- Valoración con estrellas ---------- */
+
+
 .valoracion {
     display: flex;
     flex-direction: row-reverse;
@@ -148,9 +102,11 @@ main .historias .titulos {
     gap: 2px;
 }
 
+
 .valoracion input[type="radio"] {
     display: none !important;
 }
+
 
 .valoracion label {
     font-size: 25px;
@@ -160,36 +116,25 @@ main .historias .titulos {
     padding: 0;
 }
 
+
 .valoracion label:hover,
 .valoracion label:hover ~ label,
 .valoracion input:checked ~ label {
     color: gold;
 }
 
-/* ---------- Tabla ---------- */
 main table.tabla-shorts {
     width: 80%;
-    margin: 30px auto;
+    margin-left: auto !important;
+    margin-right: auto !important;
     border-collapse: collapse;
     text-align: center;
-    box-shadow: 0 0 20px rgba(139, 0, 0, 0.5);
 }
 
-main table.tabla-shorts th {
-    background-color: var(--rojo);
-    color: #fff;
-    letter-spacing: 1px;
-    padding: 15px;
-}
-
+main table.tabla-shorts th,
 main table.tabla-shorts td {
     text-align: center;
     padding: 15px;
-    border-bottom: 1px solid #333;
-}
-
-main table.tabla-shorts tbody tr:nth-child(even) {
-    background-color: #111;
 }
 
 main table.tabla-shorts a,
@@ -199,80 +144,5 @@ main table.tabla-shorts a:visited {
 }
 
 main table.tabla-shorts a:hover {
-    color: var(--rojo) !important;
-    text-shadow: 0 0 8px var(--rojo);
-}
-
-/* ---------- Formulario ---------- */
-form {
-    display: flex;
-    flex-direction: column;
-    gap: 10px;
-    max-width: 500px;
-    margin: 30px auto;
-    text-align: left;
-}
-
-form input,
-form textarea {
-    background-color: #111;
-    color: var(--texto);
-    border: 1px solid #333;
-    border-radius: 6px;
-    padding: 10px;
-    font-family: inherit;
-    font-size: 16px;
-}
-
-form input:focus,
-form textarea:focus {
-    outline: none;
-    border-color: var(--rojo);
-    box-shadow: 0 0 10px rgba(139, 0, 0, 0.7);
-}
-
-form button {
-    background-color: var(--rojo);
-    color: #fff;
-    border: none;
-    border-radius: 6px;
-    padding: 12px;
-    font-size: 16px;
-    cursor: pointer;
-    box-shadow: 0 0 15px rgba(139, 0, 0, 0.6);
-}
-
-form button:hover {
-    background-color: #b30000;
-}
-
-/* ---------- Pie ---------- */
-footer {
-    text-align: center;
-    padding: 20px;
-}
-
-/* ---------- Móvil ---------- */
-@media (max-width: 800px) {
-    main {
-        width: 92%;
-        padding: 10px;
-    }
-
-    .historia,
-    .historia:nth-child(even) {
-        flex-direction: column;
-    }
-
-    .historia .fotos {
-        width: 100%;
-    }
-
-    main table.tabla-shorts {
-        width: 100%;
-    }
-
-    h1 {
-        font-size: 28px;
-    }
+    color: #8b0000 !important;
 }
